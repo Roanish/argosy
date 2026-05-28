@@ -1,0 +1,6 @@
+# Godot cache and imported assets
+.godot/
+
+# OS clutter
+.DS_Store
+Thumbs.db

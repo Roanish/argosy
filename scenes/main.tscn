@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c8tpajr0sdqpk"]
+
+[ext_resource type="Script" uid="uid://cw8ke744ksxjm" path="res://scripts/main.gd" id="1_jyhfs"]
+[ext_resource type="Script" uid="uid://bxaqy1jnxj7wi" path="res://scripts/player/player_ship.gd" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://df6tq8nu8lbet" path="res://assets/sprites/player_ship.png" id="3_jyhfs"]
+[ext_resource type="Script" uid="uid://tc1ugyjfbef6" path="res://scripts/world/space_station.gd" id="3_sugp2"]
+[ext_resource type="Script" uid="uid://c2ufa7wvjk0fi" path="res://scripts/player/player_camera.gd" id="3_tbgi4"]
+
+[node name="Main" type="Node2D" unique_id=1275964813]
+script = ExtResource("1_jyhfs")
+
+[node name="PlayerShip" type="CharacterBody2D" parent="." unique_id=976950954]
+script = ExtResource("1_o5qli")
+
+[node name="Camera2D" type="Camera2D" parent="PlayerShip" unique_id=1964489088]
+zoom = Vector2(0.8, 0.8)
+script = ExtResource("3_tbgi4")
+
+[node name="Sprite2D" type="Sprite2D" parent="PlayerShip" unique_id=1283644045]
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("3_jyhfs")
+
+[node name="SpaceStation" type="Node2D" parent="." unique_id=988275983]
+script = ExtResource("3_sugp2")
